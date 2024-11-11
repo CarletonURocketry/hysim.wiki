@@ -83,10 +83,10 @@ Press Enter 3 times, you should be greeted by `nsh>`
 https://nuttx.apache.org/docs/latest/applications/wireless/wapi/wireless.html
 
 https://nuttx.apache.org/docs/latest/platforms/xtensa/esp32/index.html#esp32-wi-fi-sta
-##### From shell
+
 Switch from wlan0 mode Ad-hoc to Managed
 ```
-wapi mode wlan0 1
+wapi mode wlan0 2
 ```
 
 Set password
