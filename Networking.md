@@ -24,6 +24,18 @@ Apply config
 ```
 renew wlan0
 ```
+### Troubleshooting
+If you get an error saying `ERROR: netlib_obtain_ipv4addr() failed` there are 2 possible reasons
+1. The ssid or password are wrong
+2. The custom wifi firmware wasn't integrated properly
+
+To confirm the latest run the following from the `nuttx` directory
+```
+cat boards/arm/rp2040/common/src/cyw43439.firmware.image
+```
+If the result is "dummy" then the custom firmware wasn't installed correctly, refer to the the installation steps about a possible fix.
+You can also monitor [this thread](https://github.com/apache/nuttx/issues/13828) in hope for an answer.
+
 
 ## Using multicast
 As for now we only manged to make multicast work with the pico sending and a normal pc receiving, not the other way around.
