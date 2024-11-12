@@ -1,5 +1,3 @@
-Press Enter 3 times, you should be greeted by `nsh>`
-
 ## Connecting to a wireless network
 
 
