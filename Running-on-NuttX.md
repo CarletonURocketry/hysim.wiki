@@ -77,6 +77,7 @@ To connect to the pico run
 ```
 tio /dev/ttyACM0
 ```
+Press Enter 3 times, you should be greeted by `nsh>`
 
 
 ### Additional resources
