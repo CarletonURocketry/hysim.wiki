@@ -36,15 +36,32 @@ You can also monitor [this thread](https://github.com/apache/nuttx/issues/13828)
 
 
 ## Using multicast
-As for now we only manged to make multicast work with the pico sending and a normal pc receiving, not the other way around.
+As for now we only manged to make multicast work with the pico sending and a pc receiving, not the other way around.
 
-The `defconfig` file you got in the setup includes the following 2 config options:
+This guide assumes you used the `defconfig` file provided by the installation instructions, if that's not the case add the following config options:
 ```
 NET_ROUTE=y
 NET_IGMP=y
 ```
+### Setup
+1. Connect the pico to a wireless network
+2. Run the following command
+```
+ifconfig
+```
+3. Add a multicast route
+```
+addroute 224.0.0.10/32 "DRaddress from the previous step"
+```
+4. Confirm changes with
+```
+route ipv4
+```
 
-
+### On Linux
+```
+sudo ip route add 224.0.0.10/32 dev YOUR_NETWORK_INTERFACE
+```
 
 ### Additional resources
 https://nuttx.apache.org/docs/latest/applications/wireless/wapi/wireless.html
