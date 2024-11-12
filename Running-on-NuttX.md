@@ -33,6 +33,7 @@ Clone the hysim nuttx-build branch to the `apps` directory
 git clone -b nuttx-build git@github.com:CarletonURocketry/hysim.git
 ```
 
+### Building nuttx
 From the `nuttx` directory run
 ```
 ./tools/configure.sh -l raspberrypi-pico-w:telnet
