@@ -41,7 +41,7 @@ From the `nuttx` directory run
 
 Download the `defconfig` file
 ```
-wget https://raw.githubusercontent.com/CarletonURocketry/hysim/refs/heads/nuttx_config/docs/defconfig -O defconfig
+wget https://raw.githubusercontent.com/CarletonURocketry/hysim/refs/heads/main/docs/defconfig -O defconfig
 ```
 
 Run the KConfig frontend
