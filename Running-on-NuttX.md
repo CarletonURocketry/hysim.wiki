@@ -1,4 +1,5 @@
 ## NuttX Setup
+### Prerequisites
 Clone the [Raspberry Pi Pico SDK](https://github.com/raspberrypi/pico-sdk)
 
 Download [this](https://github.com/georgerobotics/cyw43-driver/blob/195dfcc10bb6f379e3dea45147590db2203d3c7b/firmware/43439A0-7.95.49.00.combined) file and place it under `PICO_SDK_PATH/lib/cyw43-driver/firmware/` (create the `firmware` directory). If the file already exists, overwrite it. This step is related to [this issue](https://github.com/apache/nuttx/issues/13828)
@@ -26,14 +27,19 @@ Confirm that picotool is installed by running
 picotool
 ```
 
-[Get Nuttx](https://nuttx.apache.org/docs/latest/quickstart/install.html), install prerequisites. Then clone both nuttx and nuttx-apps from repo.
+### NuttX installation
+Follow the [NuttX documentation](https://nuttx.apache.org/docs/latest/quickstart/install.html), install dependencies and clone `nuttx-apps`
+
+Clone our NuttX fork, it includes some modifications to enable all gpio outputs
+```
+git clone -b raspberry-pi-pico-w-deploy git@github.com:CarletonURocketry/nuttx.git nuttx
+```
 
 Clone the hysim nuttx-build branch to the `apps` directory
 ```
 git clone -b nuttx-build git@github.com:CarletonURocketry/hysim.git
 ```
-
-### Building nuttx
+### Building NuttX
 From the `nuttx` directory run
 ```
 ./tools/configure.sh -l raspberrypi-pico-w:telnet
