@@ -22,12 +22,16 @@ Apply config
 ```
 renew wlan0
 ```
+#### To see the active options for the connection
+```
+wapi show wlan0
+```
 ### Troubleshooting
 If you get an error saying `ERROR: netlib_obtain_ipv4addr() failed` there are 2 possible reasons
 1. The ssid or password are wrong
 2. The custom wifi firmware wasn't integrated properly
 
-To confirm the latest run the following from the `nuttx` directory
+To confirm the missing firmware run the following from the `nuttx` directory
 ```
 cat boards/arm/rp2040/common/src/cyw43439.firmware.image
 ```
