@@ -2,16 +2,9 @@
 ### Prerequisites
 Clone the [Raspberry Pi Pico SDK](https://github.com/raspberrypi/pico-sdk)
 
-~~Download [this](https://github.com/georgerobotics/cyw43-driver/blob/195dfcc10bb6f379e3dea45147590db2203d3c7b/firmware/43439A0-7.95.49.00.combined) file and place it under `PICO_SDK_PATH/lib/cyw43-driver/firmware/` (create the `firmware` directory). If the file already exists, overwrite it. This step is related to [this issue](https://github.com/apache/nuttx/issues/13828)~~
-
-
 Set PICO_SDK_PATH environment variable in `~/.bashrc`
 ```
 export PICO_SDK_PATH=<absolute_path_to_pico-sdk_directory>
-```
-~~and also this one~~
-```
-export CONFIG_CYW43439_FIRMWARE_BIN_PATH="${PICO_SDK_PATH}/lib/cyw43-driver/firmware/43439A0-7.95.49.00.combined"
 ```
 
 Load the env variables
