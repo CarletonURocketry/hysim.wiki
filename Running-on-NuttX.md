@@ -41,22 +41,10 @@ Clone the hysim nuttx-build branch to the `apps` directory
 git clone -b nuttx-build git@github.com:CarletonURocketry/hysim.git
 ```
 ### Building NuttX
-From the `nuttx` directory run
+From the `nuttx` directory run, this imports our config file directly
 ```
-./tools/configure.sh -l raspberrypi-pico-w:telnet
+./tools/configure.sh -l cuinspace-pico-w:telnet
 ```
-
-Download the `defconfig` file
-```
-wget https://raw.githubusercontent.com/CarletonURocketry/hysim/refs/heads/main/docs/defconfig -O defconfig
-```
-
-Run the KConfig frontend
-```
-make menuconfig
-```
-
-then press `o` (Load) -> `defconfig` -> 2 x Enter -> `s` (save) -> `.config` -> Enter -> `q` (quit)
 
 and finally build nuttx 
 ```
